@@ -1,0 +1,106 @@
+#app-root,
+.app-root {
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI",
+    Roboto, "Helvetica Neue", Arial;
+  color: #0f172a;
+  min-height: 100vh;
+  background: linear-gradient(180deg, #ffffff 0%, #f0f7ff 40%, #e6f0ff 100%);
+}
+
+.app-header {
+  max-width: 900px;
+  margin: 2rem auto 1rem;
+  padding: 2rem;
+  text-align: center;
+}
+.app-header h1 {
+  margin: 0;
+  font-size: 1.75rem;
+}
+.subtitle {
+  color: #475569;
+  margin-top: 0.5rem;
+}
+
+.app-main {
+  max-width: 900px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+  padding: 1rem;
+}
+.panel {
+  background: white;
+  border-radius: 12px;
+  padding: 1rem 1.25rem;
+  box-shadow: 0 6px 20px rgba(16, 24, 40, 0.06);
+}
+.panel h2 {
+  margin-top: 0;
+}
+
+.recorder .controls {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.btn {
+  padding: 0.5rem 0.75rem;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  background: white;
+  cursor: pointer;
+}
+.btn.primary {
+  background: linear-gradient(90deg, #2563eb, #06b6d4);
+  color: white;
+  border: none;
+}
+.btn.danger {
+  background: #fee2e2;
+  border-color: #fecaca;
+}
+
+.preview audio {
+  margin-top: 0.75rem;
+  width: 100%;
+}
+.status {
+  margin-top: 0.5rem;
+  color: #64748b;
+}
+
+.transcript {
+  margin-top: 1rem;
+}
+.transcript pre {
+  white-space: pre-wrap;
+  word-wrap: break-word;
+  background: #f8fafc;
+  padding: 0.75rem;
+  border-radius: 8px;
+}
+
+.transcript-box {
+  background: #f8fafc;
+  padding: 1rem;
+  border-radius: 8px;
+  max-height: 40vh;
+  overflow: auto;
+}
+.muted {
+  color: #64748b;
+}
+.actions {
+  margin-top: 0.5rem;
+  display: flex;
+  gap: 0.5rem;
+}
+
+@media (min-width: 900px) {
+  .app-main {
+    grid-template-columns: 1fr 1fr;
+  }
+}
